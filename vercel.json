@@ -1,8 +1,8 @@
 {
-  "version" : 2,
+  "version" : 1,
   "build" : [
     {
-      "src": "./main.py",
+      "src": "/main.py",
       "use": "@vercel/python"
     }
   ],
